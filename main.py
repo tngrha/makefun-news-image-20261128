@@ -662,7 +662,7 @@ DATE_CHECK = [
 ("FedEx plane overruns Miami runway", "Tue 25 Nov"),
 ("Denisovan remains found in S. China", "Mon 24 Nov"),
 ("Antarctic sea-ice record low", "October data"),
-("Spain votes", "Sun 29 Nov, not yet"),
+("Argentina bans central bank printing money", "Thu 26 Nov"),
 ]
 
 NUMBERS = ("THE DAY IN NUMBERS  \u2014  1,246 drones  \u00b7  10 killed in Kunar  "
@@ -819,9 +819,8 @@ def build():
     draw_datecheck(cv, M, 956, CW, 38)
     draw_text_c(cv, "Every story here happened, or was first reported, on Saturday 28 November 2026.",
                 W / 2, 1004, 10, INK)
-    draw_text_c(cv, "CLAIM = one side's account. REPORTED = as reported by the named source. Sources: AP, Reuters, BBC, "
-                    "Al Jazeera, Guardian, CNBC, AFP, UN News and others. Original drawings.",
-                W / 2, 1016, 9, GREY)
+    draw_text_c(cv, "CONFIRMED = independently confirmed. CLAIM = one side's account. REPORTED = as reported by the named source. Sources: AP, Reuters, BBC, Al Jazeera, Guardian, CNBC, AFP, UN News.",
+                W / 2, 1016, 8.5, GREY)
     return cv
 
 def main():
