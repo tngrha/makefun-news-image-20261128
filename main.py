@@ -636,19 +636,20 @@ BRIEFS = [
 (41, "Germany approves biggest defence spend since Cold War", "EL PAIS"),
 (42, "Shanghai stocks jump 3.7%; Hang Seng up 2.1%", "CNBC"),
 (43, "Telescope images black hole jet in detail", "PHYS.ORG"),
-(44, "Germany passes record EUR 556bn budget", "NEWS WIRES"),
+(44, "Storms flood Australia's east coast", "GUARDIAN"),
 (45, "Malinin sets short program world record, 114.81", "JAPAN TIMES"),
 (46, "Costa Rica bars UN rapporteur Albanese", "GUARDIAN"),
 (47, "Eight found dead on migrant boat near Canaries", "NZZ"),
 (48, "Tanker capsizes off Ibiza with 7,000t diesel", "BBC"),
 (49, "Putin unveils nuclear submarine with Zircon missiles", "AL JAZEERA"),
-(50, "COP31 ends without fossil-fuel deal", "EMPIRE TIMES"),
+(50, "Matildas beat Colombia 3-1 in Catley's 150th", "ABC NEWS"),
 (51, "S. Korea breaks ground on major AI data centre", "YONHAP"),
 (52, "Mexico files complaint over DEA tip lines", "EURONEWS"),
 ]
 
 TIMELINE = [
 ("~04:00", "Kunar blast"),
+("~05:00", "Storms flood NSW"),
 ("~08:00", "Victoria result"),
 ("~10:00", "1,246 drones"),
 ("~13:00", "EU budget fails"),
